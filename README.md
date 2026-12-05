@@ -19,6 +19,11 @@ The research presents a hypothetical cloud-based ERP system called **CloudERP**,
 - Propose implementation planning and performance indicators.
 
 ## System Design
+### CloudERP Architecture Diagram
+
+The following diagram illustrates the proposed four-layer architecture of the CloudERP system, showing how users, ERP application services, cloud platforms, infrastructure, and analytics interact.
+
+![CloudERP Architecture](CloudERP-Architecture.png)
 
 The proposed CloudERP system is organized around six core functional modules:
 
